@@ -1,0 +1,28 @@
+/* ========================
+   Tab
+======================== */
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+/* header */
+#header nav{
+  flex-direction: column;
+}
+
+}
+/* ========================
+   Mobile
+======================== */
+@media (max-width: 480px) {
+  .section {
+    padding: 40px 0;
+  }
+  /* header */
+  /* header */
+#header nav{
+  flex-direction: column;
+}
+
+
+}
