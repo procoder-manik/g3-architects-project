@@ -154,9 +154,6 @@ small {
 
 .grid-two {
    grid-template-columns: repeat(2, 1fr);
-  /* grid-template-rows: repeat(auto-fit, minmax(280px, 1fr)); */
-  
-  
 }
 
 .grid-3 {
@@ -264,7 +261,7 @@ textarea:focus {
   margin: auto 20px;
 }
 
-  /* <!-- QuickFeatures Section --> */
+/* <!-- QuickFeatures Section --> */
 #QuickFeatures .QuickFeatures-container{
   display: flex;
   align-items: center;
@@ -273,12 +270,14 @@ textarea:focus {
 
 #QuickFeatures .QuickFeatures-content{
   max-width: 520px;
-  margin-left: 100px;
+  margin-left: 50px;
+  width:100%;
 }
 #QuickFeatures .QuickFeatures-content h2{
   font-weight: 800;
   line-height: 1.25;
 }
+
 #QuickFeatures .QuickFeatures-content .title-lite{
   font-weight: 400;
   color: var(--text-light);
