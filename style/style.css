@@ -292,10 +292,15 @@ textarea:focus {
 
 /* <!-- Features you will love & enjoy --> */
 
-#features {}
+
+#features .container {
+ gap: 20px;
+ align-items: start;
+}
 #features .features-content {
   max-width: 580px;
 }
+
 #features .features-content .features-title {
   line-height: 1.25;
   margin-bottom: 20px;
@@ -308,7 +313,7 @@ textarea:focus {
 #features .features-content .card{
   border-radius: 8px;
   box-shadow: var(--shadow-sm);
-  padding: 30px;
+  padding: 20px 30px;
 }
 #features .features-content .card .f-card-title{
   font-size: 20px;
@@ -320,9 +325,29 @@ textarea:focus {
   margin-bottom: 30px;
 }
 
+
 #features .features-img {
-  background-image: url("../images/architect.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+ margin-left: 120px;
+}
+
+/* badge */
+#features .badge{
+  display: inline-block;
+  padding: 46px 42px;
+  border-radius: 8px;
+  margin-top: -150px;
+  margin-left: -100px;
+ 
+}
+#features .badge .badge-year{
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  font-weight: 900;
+  color: var(--text-white);
+}
+#features .badge .badge-experience{
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 40px;
+  color: var(--text-white);
 }

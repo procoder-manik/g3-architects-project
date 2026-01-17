@@ -21,6 +21,25 @@
   margin-left: 0 ;
 }
 
+/* <!-- Features you will love & enjoy --> */
+#features .container {
+ flex-direction: column;
+ gap: 30px;
+}
+
+#features .features-img {
+ margin: 0 auto;
+ display: flex;
+ flex-direction: column;
+ gap: 40px;
+}
+
+#features .badge{
+  margin: 0 auto;
+  width: 100% ;
+}
+
+
 
 
 
@@ -50,10 +69,24 @@
 #QuickFeatures .QuickFeatures-content{
   margin-left: 0 ;
 }
+/* <!-- Features you will love & enjoy --> */
+#features .container {
+ flex-direction: column;
+ gap: 30px;
+}
 
+#features .features-img {
+ margin: 0 auto;
+ display: flex;
+ flex-direction: column;
+ gap: 40px;
+}
 
-
-
+#features .badge{
+  margin: 0 auto;
+  width: 100% ;
+ 
+}
 
 
 
